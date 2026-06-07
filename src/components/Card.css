@@ -12,3 +12,12 @@ img {
     object-fit: cover;
     margin-top: 25px;
 }
+
+button {
+  border-radius: 7px;
+  background-color: #dac25b;
+  border-color: transparent;
+  color: white;
+  font-size: 16px;
+  padding: 7px 22px;
+}

@@ -6,7 +6,11 @@ const Card = (props) => {
     <div className="Card">
       <img src={props.img} alt="store_img" />
         <h2>{props.name}</h2>
-        <p>{props.hours}</p>   
+        <p>{props.city}</p>
+        <p>{props.hours}</p>
+        <a href={props.site} target="_blank" rel="noopener noreferrer">
+          <button>Website</button>
+      </a> 
     </div>
   )
 }
