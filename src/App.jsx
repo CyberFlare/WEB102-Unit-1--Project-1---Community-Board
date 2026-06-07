@@ -5,7 +5,7 @@ const App = () => {
 
   return (
     <div className="App">
-      <h1>SoCal GA Locals</h1> 
+      <h1>SoCal GA Locals Schedule</h1> 
       <div className="cards">
         <Card name="Project CCG" city="Alhambra" hours="BO3: Sun 3 PM & Wed 6 PM" img="https://storefronts-assets.tcgplayer.com/media/32944aec-cc0d-425d-bc54-ba3f5b5da771/bc1b9b8c-c280-4dfb-bd9b-b769a9138862/circle%20logo.png" site="https://projectccg.com"/>
         <Card name="Topspot Cards" city="Anaheim" hours="BO3: Sun 5 PM, BO1: Thurs 6 PM" img="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyNaI6Z3Ox7EVTXkjQ78LhumM-LSnPdJRtOw&s" site="https://topspot.cards/"/>
